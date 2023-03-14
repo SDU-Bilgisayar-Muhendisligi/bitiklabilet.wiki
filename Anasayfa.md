@@ -1,12 +1,14 @@
 # Bitıklabilet
 
-**Proje Tanımı:** 
+**Proje Tanımı:**
 
 
 
 
+**Proje Kategorisi**  
 
-**Proje Kategorisi**
 **Referans Uygulama:** www.obilet.com
+
 **Grup Adı:** Firebase
+
 **Proje Ekibi:**
