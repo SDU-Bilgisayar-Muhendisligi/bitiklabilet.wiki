@@ -1,1 +1,1 @@
-1. **Seyahat Sorgulama:**fgsgssg
+1. **Seyahat Sorgulama:**
