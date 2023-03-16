@@ -1,2 +1,1 @@
-.
-![Uploading Ekran_Goruntusu_124.png…]()
+![Proje Planı](https://www.hizliresim.com/5qrx3hd)
