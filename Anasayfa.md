@@ -10,19 +10,19 @@
 
 **Proje Ekibi:** Nuray,Hakan
 
-**[Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Proje-Plan%C4%B1)**
+**1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Proje-Plan%C4%B1)**
 
-**[Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Gereksinim-Analizi)**
+**2. [Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Gereksinim-Analizi)**
 
-**[Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Durum-Diyagram%C4%B1)**
+**3. [Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Durum-Diyagram%C4%B1)**
 
-**[Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Durum-Senaryolar%C4%B1)**
+**4. [Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Durum-Senaryolar%C4%B1)**
 
-**[Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Veritaban%C4%B1-Diyagram%C4%B1)**
+**5. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Veritaban%C4%B1-Diyagram%C4%B1)**
 
-**[Front-End](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Front-End)**
+**6. [Front-End](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Front-End)**
 
-**[Back-End](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Back-End)**
+**7. [Back-End](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Back-End)**
 
-**[Test](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Test)**
+**8. [Test](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Test)**
 
