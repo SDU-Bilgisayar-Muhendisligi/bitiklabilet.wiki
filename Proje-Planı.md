@@ -1,1 +1,1 @@
-![Proje Planı](https://www.hizliresim.com/5qrx3hd)
+[Proje Planı](https://www.hizliresim.com/5qrx3hd)
