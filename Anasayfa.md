@@ -9,3 +9,5 @@
 **Grup Adı:** Firebase
 
 **Proje Ekibi:** Nuray,Hakan
+
+**[Proje Planı:https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Proje-Plan%C4%B1]**
