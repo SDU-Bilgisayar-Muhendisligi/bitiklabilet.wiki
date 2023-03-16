@@ -4,7 +4,7 @@
 
 **Sefer Güncelleme:** Uygulamaya konulmuş sefer admin tarafından güncellenebilecek. Güncellemek istenilen sefer tekrar siteye aynı sefer yerine atılır. Eski versiyon silinir yerine güncel hali gelir. Genellikle seferin saatinde gerçekleştirilemeyeceği ve ileri tarihe alınması durumlarında kullanılır.(Rötar)
 
-**Üye girişi :**Kullanıcının uygulamaya ilk girdiği anda karşısına üye ol ve giriş yap seçenekleri çıkacak. Zaten üye ise giriş yap seçeneğini seçer. Mail adresi ve şifresini girerek uygulamaya giriş yapar.
+**Üye girişi :** Kullanıcının uygulamaya ilk girdiği anda karşısına üye ol ve giriş yap seçenekleri çıkacak. Zaten üye ise giriş yap seçeneğini seçer. Mail adresi ve şifresini girerek uygulamaya giriş yapar.
 
 **Üye ol:** Kullanıcının uygulamaya ilk girdiği anda karşısına üye ol ve giriş yap seçenekleri çıkacak. Üye değilse üye ol seçeneğini seçer. 
 Ad ,Soyad , mail adresi ve belirleyeceği şifreyi girerek uygulamaya kaydolur.
