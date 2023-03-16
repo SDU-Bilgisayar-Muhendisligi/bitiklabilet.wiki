@@ -1,6 +1,6 @@
 **Otobüsleri saate göre sıralama:** Kullanıcı seyahat edeceği günü girdikten sonra saatleri ve fiyatları ile birlikte karşısına çeşitli otobüs firmaları çıkar. Bu ekranda uygulamanın üst kısmında saate göre sıralama seçeneği bulunacaktır. Buna 1 kere tıkladığında ise seferler en yakın saatten ,gün bitimine kadar seferleri sıralar.
 
-**Otobüs filtreleme:**Kullanıcı gideceği yeri seçtikten sonra filtrele kısmında firmaya göre seçeneğinden istediği firmayla gün içindeki bütün otobüsleri görebilir.
+**Otobüs filtreleme:** Kullanıcı gideceği yeri seçtikten sonra filtrele kısmında firmaya göre seçeneğinden istediği firmayla gün içindeki bütün otobüsleri görebilir.
 
 **Ödeme yapma:** Kullanıcı yeri,tarihi,zamanı,firmasını ve koltuğunu seçtikten sonra onayla ve devam et seçeneğiyle ödeme yapma kısmına gelir.Bu kısımda iletişim bilgileri,yolcu bilgileri ve ödeme bilgilerini girerek güvenle ödemesini yapabilir.
 
