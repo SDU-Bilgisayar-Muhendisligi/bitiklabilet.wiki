@@ -10,4 +10,11 @@
 
 **Proje Ekibi:** Nuray,Hakan
 
-**[Proje Planı:https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Proje-Plan%C4%B1]**
+**[Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Proje-Plan%C4%B1)**
+**[Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Gereksinim-Analizi)**
+**[Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Durum-Diyagram%C4%B1)**
+**[Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Durum-Senaryolar%C4%B1)**
+**[Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Veritaban%C4%B1-Diyagram%C4%B1)**
+**[Front-End](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Front-End)**
+**[Back-End](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Back-End)**
+**[Test](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Test)**
