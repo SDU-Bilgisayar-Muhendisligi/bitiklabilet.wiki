@@ -4,7 +4,7 @@
 
 **Ödeme yapma:** Kullanıcı yeri,tarihi,zamanı,firmasını ve koltuğunu seçtikten sonra onayla ve devam et seçeneğiyle ödeme yapma kısmına gelir.Bu kısımda iletişim bilgileri,yolcu bilgileri ve ödeme bilgilerini girerek güvenle ödemesini yapabilir.
 
-**Geçmiş Seferlerim:** Kullanıcı ana menü çubuğundaki seyahatlerim kısmından geçmiş tarihte gerçekleştirdiği seferleri görebilir.
+**Geçmiş Seferlerim:** Kullanıcı anasayfadan seyahatlerim alt kategorisini seçerek geçmiş tarihte gerçekleştirdiği seferleri görebilir.
 
 **Hesap Bilgilerini Görüntüleme:** Kullanıcı ana menü çubuğundaki hesabım kısmına girerek profilim kategorisine tıkladıktan sonra kullanıcı
  bilgilerini ,fatura bilgilerini ve kayıtlı yolcuları görebilir.
