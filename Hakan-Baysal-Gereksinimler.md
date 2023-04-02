@@ -1,6 +1,6 @@
-**Sefer ekleme:** Uygulama adminlerinin ulaşabileceği yetkinlikte olacak bir bölüm. Sefer ekleme, sefer silme, ve sefer güncelleme sayfanın bir bölümünde bulunacak. Sefer silmeye basıldığında silinmesi istenilen sefer seçilerek dergi silinme işlemi yapılabilecek.
+**Sefer ekleme:** Uygulama adminlerinin ulaşabileceği yetkinlikte olabilecek bir diğer bölüm. Sefer silme, dergi ekleme, sefer güncelleme sayfanın bir bölümünde olacak. Ekleme butonuna basıldığında istenilen sefer firma ,tarih ,saat ve otobüs kapasitesi girilerek eklenecek.
 
-**Sefer silme:** Uygulama adminlerinin ulaşabileceği yetkinlikte olabilecek bir diğer bölüm. Sefer silme, dergi ekleme, sefer güncelleme sayfanın bir bölümünde olacak. Ekleme butonuna basıldığında istenilen sefer firma ,tarih ,saat ve otobüs kapasitesi girilerek eklenecek.
+**Sefer silme:** Uygulama adminlerinin ulaşabileceği yetkinlikte olacak bir bölüm. Sefer ekleme, sefer silme, ve sefer güncelleme sayfanın bir bölümünde bulunacak. Sefer silmeye basıldığında silinmesi istenilen sefer seçilerek dergi silinme işlemi yapılabilecek.
 
 **Sefer Güncelleme:** Uygulamaya konulmuş sefer admin tarafından güncellenebilecek. Güncellemek istenilen sefer tekrar siteye aynı sefer yerine atılır. Eski versiyon silinir yerine güncel hali gelir. Genellikle seferin saatinde gerçekleştirilemeyeceği ve ileri tarihe alınması durumlarında kullanılır.(Rötar)
 
