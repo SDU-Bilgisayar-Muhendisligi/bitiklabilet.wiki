@@ -1,1 +1,1 @@
-.
+[Tasarım Video](https://youtube.com/shorts/BqKVzCMTWFY?feature=share).
