@@ -12,4 +12,4 @@ Hesap Bilgilerini Düzenleme: Kullanıcı ana menü çubuğundaki hesabım kısm
 
 Hesap Dondurma: Kullanıcı ana menü çubuğundaki hesabım kısmına girerek uygulamanın en altında hesap dondur seçeneğine tıklayarak hesabını dondurabilir.
 
-[Nuray Araç Tasarım](https://youtube.com/shorts/DkzrIVX154g?feature=share)
+[Nuray Araç Tasarım](https://youtu.be/VUvZmJzPqRM)
