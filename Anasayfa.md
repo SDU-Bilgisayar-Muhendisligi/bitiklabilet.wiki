@@ -26,3 +26,7 @@
 
 **8. [Test](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Test)**
 
+**9. [Geliştirici ve Kullanıcı Dokümantasyonu](https://github.com/SDU-Bilgisayar-Muhendisligi/bitiklabilet/wiki/Geli%C5%9Ftirici-ve-Kullan%C4%B1c%C4%B1-Dok%C3%BCmantasyonu
+)**
+
+
